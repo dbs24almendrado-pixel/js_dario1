@@ -1,0 +1,359 @@
+body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f3f3;
+        }
+
+        /* GRID PRINCIPAL */
+        .grid-container {
+            display: grid;
+            grid-template-rows: auto auto 1fr;
+            min-height: 100vh;
+        }
+
+        /* CABECERA */
+        header {
+            background: linear-gradient(135deg, #35694d, #2a4f3a);
+    color: white;
+    padding: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start; /* <-- como antes */
+    gap: 20px;
+    position: relative;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+    z-index: 999; /* <-- MUY IMPORTANTE */
+}
+
+        header .logo2 {
+            height: 200px; 
+            margin-left: auto;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            height: 100%;
+            object-fit: cover;
+            width: 60%;
+        }
+        
+
+        header .logo2:hover {
+            transform: scale(1.05);
+        }
+
+        .dino {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+            animation: slideDown 1s ease-out;
+        }
+
+        /* MENÚ */
+        nav {
+            background-color: #3a3a3a;
+            padding: 12px;
+            color: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+             z-index: 999; /* <-- AHORA SÍ SE VE EL SUBMENÚ */
+}
+        
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        nav ul li {
+            position: relative;
+            transition: transform 0.2s ease;
+        }
+
+        nav ul li:hover {
+            transform: translateY(-3px);
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: color 0.3s ease;
+        }
+
+        nav a:hover {
+            color: #69adb6;
+        }
+
+        /* SUBMENÚ */
+        nav ul li ul {
+           display: none;
+    position: absolute;
+    top: 100%;   /* <-- PEGADO AL PADRE */
+    left: 0;
+    background: #4a4a4a;
+    padding: 0;
+    margin: 0;   /* <-- SIN HUECOS */
+    width: 160px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+    z-index: 9999; /* <-- SIEMPRE POR ENCIMA */
+        
+        }
+
+        nav ul li:hover ul {
+            display: block;
+        }
+
+        .limenu {
+            padding: 12px;
+            border-bottom: 1px solid #333;
+            transition: background 0.3s ease;
+        }
+
+        .limenu:hover {
+            background: #5c5c5c;
+        }
+
+        /* CONTENIDO */
+        main {
+            padding: 40px;
+            background-image: url(../imagenes/fondoc.jpg);
+            background-size: cover;
+            background-position: center;
+            min-height: 500px;
+            position: relative;
+            text-align: center;
+            color: white;
+            animation: fadeIn 1.2s ease-out;
+        }
+
+        /* Overlay para mejorar estética */
+        main::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background: rgba(0,0,0,0.45);
+            backdrop-filter: blur(2px);
+        }
+
+        main h1 {
+            position: relative;
+            font-size: 3rem;
+            font-weight: 800;
+            margin-bottom: 10px;
+            text-shadow: 0 4px 10px rgba(0,0,0,0.7);
+            animation: popIn 0.8s ease-out;
+        }
+
+        main p {
+            position: relative;
+            font-size: 1.3rem;
+            opacity: 0.9;
+            animation: fadeIn 1.5s ease-out;
+        }
+
+        /* ANIMACIONES */
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideDown {
+            from { transform: translateY(-20px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        @keyframes popIn {
+            0% { transform: scale(0.7); opacity: 0; }
+            100% { transform: scale(1); opacity: 1; }
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 600px) {
+            .dino {
+                font-size: 2.2rem;
+            }
+
+            header .logo2 {
+                height: 90px;
+            }
+
+            nav ul {
+                flex-direction: column;
+                gap: 12px;
+            }
+
+            nav ul li ul {
+                position: static;
+                width: 100%;
+            }
+
+            .limenu {
+                width: 100%;
+            }
+        }
+
+        /* FORMULARIO REGISTRO */
+.form-registro {
+    position: relative;
+    margin: 40px auto;
+    max-width: 450px;
+    background: rgba(255,255,255,0.12);
+    padding: 30px;
+    border-radius: 12px;
+    backdrop-filter: blur(4px);
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    animation: fadeIn 1.2s ease-out;
+}
+
+.form-registro .campo {
+    margin-bottom: 20px;
+    text-align: left;
+}
+
+.form-registro label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 6px;
+    color: #e6e6e6;
+}
+
+.form-registro input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    font-size: 1rem;
+    background: rgba(255,255,255,0.85);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.form-registro input:focus {
+    transform: scale(1.02);
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+.btn-registro {
+    width: 100%;
+    padding: 14px;
+    background: #2a4f3a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 1.2rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.btn-registro:hover {
+    background: #35694d;
+    transform: translateY(-3px);
+}
+
+/* NOTIFICACIÓN DINÁMICA */
+#notificacion-dia {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: linear-gradient(135deg, #35694d, #2a4f3a);
+    color: white;
+    padding: 18px 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+    font-size: 1.1rem;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease, transform 0.6s ease;
+    z-index: 99999;
+}
+
+#notificacion-dia.mostrar {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* RELOJ */
+.dino-clock {
+    position: fixed;
+    bottom: 20px;
+    left: 20px;          /* ← izquierda, la notificación va a la derecha */
+    background: linear-gradient(135deg, #1a2e22, #2a4f3a);
+    border-radius: 14px;
+    padding: 14px 24px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 6px;
+    border: 1px solid rgba(105,173,182,0.25);
+    box-shadow: 0 6px 24px rgba(0,0,0,0.5);
+    z-index: 99998;      /* justo por debajo de la notificación */
+}
+.clock-label {
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #69adb6;
+    text-transform: uppercase;
+}
+.clock-time {
+    font-size: 2.2rem;
+    font-weight: 800;
+    color: #ffffff;
+    letter-spacing: 3px;
+    text-shadow: 0 0 16px rgba(105,173,182,0.4);
+    line-height: 1;
+}
+.clock-time .colon {
+    animation: blink 1s step-end infinite;
+    color: #69adb6;
+}
+.clock-date {
+    font-size: 0.75rem;
+    font-weight: 400;
+    color: rgba(255,255,255,0.5);
+    letter-spacing: 1px;
+}
+.clock-bar {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #69adb6, transparent);
+    opacity: 0.5;
+}
+@keyframes blink {
+    50% { opacity: 0.2; }
+}
+/* CARRUSEL AUTOMÁTICO */
+.contenedor-carrusel {
+    margin: 30px auto;
+    max-width: 500px;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+    position: relative;
+    z-index: 10;
+}
+
+#imagen-carrusel {
+    width: 100%;
+    display: block;
+    animation: fadeIn 0.8s ease-out;
+    position: relative;
+    z-index: 11;
+}
+
+/* CONTADOR DE VISITAS */
+.contador-visitas {
+    margin-top: 20px;
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #fff;
+}
+

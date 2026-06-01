@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DINOWIKI</title>
+    <link rel="stylesheet" href="CSS/hoja.css">
+    <!-- Tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <script src="js/Java.js" defer></script>
+
+       
+  
+</head>
+
+<body>
+    <div class="grid-container">
+
+        <header>
+            <h1 class="dino">DINOWIKI</h1>
+            <img src="imagenes/tituloa.png" alt="Logo" class="logo2">
+            <div id="notificacion-dia" class="notificacion-oculta"></div>
+        </header>
+
+        <nav>
+            <ul>
+                <li><a href="2pw_Dario.html">Inicio</a></li>
+
+                <li><a href="#">Grupos</a>
+                    <ul>
+                        <li class="limenu"><a href="saurisquios.html">Saurisquios</a></li>
+                        <li class="limenu"><a href="ornitisquios.html">Ornitisquios</a></li>
+                        <li class="limenu"><a href="voladores.html">Reptiles voladores</a></li>
+                        
+                    </ul>
+                </li>
+
+                <li><a href="perfiles.html">Perfiles repercutivos</a></li>
+                <li><a href="formulario.html">Registrate</a></li>
+            </ul>
+        </nav>
+
+        <main>
+            <h1>WELCOME TO DINOWIKI</h1>
+            <p>Explora y descubre con cada paso</p>
+            <!-- RELOJ FLOTANTE (fuera del header) -->
+            <div class="dino-clock" id="reloj-flotante">
+            <div class="clock-label">🦖 HORA</div>
+            <div class="clock-bar"></div>
+            <div class="clock-time">
+                <span id="hh">00</span><span class="colon">:</span><span id="mm">00</span><span class="colon">:</span><span id="ss">00</span>
+            </div>
+            <div class="clock-bar"></div>
+            <div class="clock-date" id="clock-date"></div>
+            </div>
+            <div id="reloj">
+            <span id="hh"></span> :
+            <span id="mm"></span> :
+            <span id="ss"></span>
+            <p id="clock-date"></p>
+            </div>
+
+        </main>
+       
+
+    </div>
+</body>
+</html>

@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurisquios – DINOWIKI</title>
+
+    <!-- Tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f3f3;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #35694d, #2a4f3a);
+            color: white;
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 20px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+            z-index: 999;
+        }
+
+        header .logo2 {
+            height: 200px;
+            margin-left: auto;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            height: 100%;
+            object-fit: cover;
+            width: 60%;
+        }
+
+        .dino {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+        }
+
+        /* NAV PRINCIPAL */
+        nav {
+            background-color: #3a3a3a;
+            padding: 12px;
+            color: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 999;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* SUBMENÚ */
+        nav ul li ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #4a4a4a;
+            padding: 0;
+            margin: 0;
+            width: 160px;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            z-index: 9999;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+        }
+
+        .limenu {
+            padding: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        /* MAIN GENERAL */
+        .main-container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            min-height: 80vh;
+        }
+
+        /* NAV LATERAL */
+        .side-nav {
+            background:rgb(140, 175, 155) ;
+            padding: 20px;
+            border-right: 2px solid #46644b;
+        }
+
+        .side-nav h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .side-nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .side-nav li {
+            margin-bottom: 12px;
+        }
+
+        .side-nav a {
+            text-decoration: none;
+            color: #2a4f3a;
+            font-weight: 600;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .content {
+            padding: 40px;
+            background: white;
+        }
+
+        .content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 800px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+
+            .side-nav {
+                border-right: none;
+                border-bottom: 2px solid #ccc;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="dino">DINOWIKI</h1>
+        <img src="imagenes/tituloa.png" alt="Logo" class="logo2">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="2pw_Dario.html">Inicio</a></li>
+
+            <li><a href="#">Grupos</a>
+                <ul>
+                    <li class="limenu"><a href="saurisquios.html">Saurisquios</a></li>
+                    <li class="limenu"><a href="ornitisquios.html">Ornitisquios</a></li>
+                    <li class="limenu"><a href="voladores.html">Reptiles voladores</a></li>
+                    
+                </ul>
+            </li>
+
+            <li><a href="perfiles.html">Perfiles repercutivos</a></li>
+             <li><a href="formulario.html">Registrate</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-container">
+    <aside class="side-nav">
+        <h2>Guía del contenido</h2>
+        <ul>
+            <li><a href="#maryanning">Mary Anning</a></li>
+            <li><a href="#cope">Edward Drinker Cope</a></li>
+            <li><a href="#marsh">O.C. Marsh</a></li>
+            <li><a href="#goodall">Richard Owen</a></li>
+            <li><a href="#actuales">Paleontólogos contemporáneos</a></li>
+        </ul>
+    </aside>
+
+    <main class="newspaper-main">
+
+    <section class="headline">
+        <h1 class="title">Perfiles Repercutivos de la Paleontología</h1>
+        <p class="subtitle">Figuras clave que transformaron nuestra comprensión del mundo prehistórico.</p>
+    </section>
+
+    <figure class="main-image">
+        <img src="imagenes/paleo1.jpg" alt="Paleontología histórica">
+        <figcaption>Ilustración clásica de trabajo paleontológico. (Dominio público)</figcaption>
+    </figure>
+
+    <section class="columns">
+
+        <!-- COLUMNA 1 -->
+        <div class="col">
+
+            <h2 id="maryanning">Mary Anning</h2>
+            <p>
+                Mary Anning (1799–1847) fue una de las figuras más influyentes de la paleontología temprana.
+                Descubrió fósiles fundamentales como el primer ictiosaurio completo y varios plesiosaurios,
+                revolucionando la comprensión de la vida marina prehistórica.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/maryanning.jpg" alt="Mary Anning">
+                <figcaption>Mary Anning, pionera de la paleontología marina.</figcaption>
+            </figure>
+
+            <p>
+                A pesar de no tener reconocimiento académico en su época, su trabajo sentó las bases de la
+                paleontología moderna y contribuyó al debate científico sobre la extinción y la evolución.
+            </p>
+
+            <h2 id="cope">Edward Drinker Cope</h2>
+            <p>
+                Cope fue uno de los paleontólogos más prolíficos del siglo XIX. Participó en la famosa
+                “Guerra de los Huesos”, una intensa rivalidad científica que llevó al descubrimiento de
+                más de 130 nuevas especies de dinosaurios.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/cope.jpg" alt="Edward Drinker Cope">
+                <figcaption>Edward Drinker Cope, figura clave en la paleontología estadounidense.</figcaption>
+            </figure>
+
+        </div>
+
+        <!-- COLUMNA 2 -->
+        <div class="col">
+
+            <h2 id="marsh">Othniel Charles Marsh</h2>
+            <p>
+                Rival directo de Cope, Marsh describió especies icónicas como <em>Triceratops</em>,
+                <em>Stegosaurus</em> y <em>Apatosaurus</em>. Su trabajo ayudó a establecer la
+                paleontología como disciplina científica formal en Estados Unidos.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/marsh.jpg" alt="Othniel Charles Marsh">
+                <figcaption>O.C. Marsh, descubridor de algunos de los dinosaurios más famosos.</figcaption>
+            </figure>
+
+            <h2 id="goodall">Richard Owen</h2>
+            <p>
+                Richard Owen acuñó el término “Dinosauria” en 1842. Fue una figura polémica pero
+                fundamental en la historia de la paleontología, responsable de la creación del
+                Museo de Historia Natural de Londres.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/owen.jpg" alt="Richard Owen">
+                <figcaption>Richard Owen, creador del término “Dinosauria”.</figcaption>
+            </figure>
+
+            <h2 id="actuales">Paleontólogos contemporáneos</h2>
+            <p>
+                Hoy en día, figuras como Paul Sereno, Jack Horner y Xu Xing continúan ampliando
+                nuestro conocimiento sobre dinosaurios, aves primitivas y ecosistemas mesozoicos.
+            </p>
+
+        </div>
+
+    </section>
+
+</main>
+
+        
+
+
+
+    </div>
+
+</body>
+</html>

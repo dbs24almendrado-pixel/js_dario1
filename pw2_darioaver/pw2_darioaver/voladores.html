@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Saurisquios – DINOWIKI</title>
+
+    <!-- Tipografía moderna -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            background-color: #f3f3f3;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #35694d, #2a4f3a);
+            color: white;
+            padding: 25px;
+            display: flex;
+            align-items: center;
+            justify-content: flex-start;
+            gap: 20px;
+            position: relative;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+            z-index: 999;
+        }
+
+        header .logo2 {
+            height: 200px;
+            margin-left: auto;
+            position: absolute;
+            top: 0;
+            right: 0;
+            bottom: 0;
+            height: 100%;
+            object-fit: cover;
+            width: 60%;
+        }
+
+        .dino {
+            font-size: 3rem;
+            font-weight: 800;
+            letter-spacing: 2px;
+            text-shadow: 0 3px 6px rgba(0,0,0,0.4);
+        }
+
+        /* NAV PRINCIPAL */
+        nav {
+            background-color: #3a3a3a;
+            padding: 12px;
+            color: white;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+            position: relative;
+            z-index: 999;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            gap: 25px;
+            justify-content: center;
+        }
+
+        nav ul li {
+            position: relative;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        /* SUBMENÚ */
+        nav ul li ul {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background: #4a4a4a;
+            padding: 0;
+            margin: 0;
+            width: 160px;
+            border-radius: 6px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+            z-index: 9999;
+        }
+
+        nav ul li:hover ul {
+            display: block;
+        }
+
+        .limenu {
+            padding: 12px;
+            border-bottom: 1px solid #333;
+        }
+
+        /* MAIN GENERAL */
+        .main-container {
+            display: grid;
+            grid-template-columns: 250px 1fr;
+            min-height: 80vh;
+        }
+
+        /* NAV LATERAL */
+        .side-nav {
+            background:rgb(140, 175, 155) ;
+            padding: 20px;
+            border-right: 2px solid #46644b;
+        }
+
+        .side-nav h2 {
+            font-size: 1.4rem;
+            margin-bottom: 15px;
+        }
+
+        .side-nav ul {
+            list-style: none;
+            padding: 0;
+        }
+
+        .side-nav li {
+            margin-bottom: 12px;
+        }
+
+        .side-nav a {
+            text-decoration: none;
+            color: #2a4f3a;
+            font-weight: 600;
+        }
+
+        /* CONTENIDO PRINCIPAL */
+        .content {
+            padding: 40px;
+            background: white;
+        }
+
+        .content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .content p {
+            font-size: 1.2rem;
+            line-height: 1.6;
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 800px) {
+            .main-container {
+                grid-template-columns: 1fr;
+            }
+
+            .side-nav {
+                border-right: none;
+                border-bottom: 2px solid #ccc;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1 class="dino">DINOWIKI</h1>
+        <img src="imagenes/tituloa.png" alt="Logo" class="logo2">
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="2pw_Dario.html">Inicio</a></li>
+
+            <li><a href="#">Grupos</a>
+                <ul>
+                    <li class="limenu"><a href="saurisquios.html">Saurisquios</a></li>
+                    <li class="limenu"><a href="ornitisquios.html">Ornitisquios</a></li>
+                    <li class="limenu"><a href="voladores.html">Reptiles voladores</a></li>
+                    
+                </ul>
+            </li>
+
+            <li><a href="perfiles.html">Perfiles repercutivos</a></li>
+             <li><a href="formulario.html">Registrate</a></li>
+        </ul>
+    </nav>
+
+    <div class="main-container">
+
+        <!-- NAV LATERAL INTERNO -->
+        <aside class="side-nav">
+            <h2>Guía del contenido</h2>
+            <ul>
+                <li><a href="#Pterosauriosbasales">Pterosaurios basales</a></li>
+                <li><a href="#Pterodactiloideos">Pterodactiloideos</a></li>
+                <li><a href="#caracteristicas">Características clave</a></li>
+                <li><a href="#importante">Dinosaurio destacado</a></li>
+            </ul>
+        </aside>
+
+        <main class="newspaper-main">
+
+    <section class="headline">
+        <h1 class="title">Pterosaurios: Los Amos del Cielo Mesozoico</h1>
+        <p class="subtitle">Los primeros vertebrados capaces de volar activamente, mucho antes que las aves.</p>
+    </section>
+
+    <figure class="main-image">
+        <img src="imagenes/ptera1.jpg" alt="Pterosaurio vintage">
+        <figcaption>Ilustración clásica de un pterosaurio en vuelo. (Dominio público)</figcaption>
+    </figure>
+
+    <section class="columns">
+
+        <div class="col">
+            <h2 id="Pterosauriosbasales">Pterosaurios Basales</h2>
+            <p>
+                Los pterosaurios más antiguos poseían colas largas y rígidas, cráneos cortos y alas menos eficientes.
+                Eran excelentes planeadores cortos y vivían cerca de lagos y mares.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/ptera2.jpg" alt="Rhamphorhynchus ilustración">
+                <figcaption>Rhamphorhynchus, un pterosaurio basal con cola en forma de timón. (Dominio público)</figcaption>
+            </figure>
+
+            <h2 id="Pterodactiloideos">Pterodactiloideos</h2>
+            <p>
+                Con colas cortas y alas más eficientes, dominaron el cielo durante el Cretácico.
+                Algunos alcanzaron tamaños comparables a una avioneta.
+            </p>
+
+            <figure class="side-image">
+                <img src="imagenes/ptera3.jpg" alt="Pteranodon vintage">
+                <figcaption>Pteranodon, famoso por su cresta aerodinámica. (Dominio público)</figcaption>
+            </figure>
+        </div>
+
+        <div class="col">
+            <h2 id="caracteristicas">Características Clave</h2>
+            <ul class="bullet-list">
+                <li>Alas de membrana sostenidas por un dedo alargado.</li>
+                <li>Huesos huecos y extremadamente ligeros.</li>
+                <li>Cerebro adaptado al vuelo.</li>
+                <li>Cuadrúpedos en tierra.</li>
+                <li>Gran diversidad de tamaños y dietas.</li>
+            </ul>
+
+            <h2 id="importante">Especies Destacadas</h2>
+            <p><strong>Pteranodon:</strong> pescador experto sin dientes.</p>
+            <p><strong>Quetzalcoatlus:</strong> el mayor animal volador conocido.</p>
+            <p><strong>Rhamphorhynchus:</strong> representante clave de los pterosaurios basales.</p>
+        </div>
+
+    </section>
+
+</main>
+
+
+
+    </div>
+
+</body>
+</html>

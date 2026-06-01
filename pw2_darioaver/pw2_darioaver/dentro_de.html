@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>DINOWIKI – Imágenes Automáticas</title>
+    <link rel="stylesheet" href="css/hoja.css">
+</head>
+
+<body>
+
+<div class="grid-container">
+
+    <!-- CABECERA -->
+    <header>
+        <h1 class="dino">DINOWIKI</h1>
+        <img src="imagenes/tituloa.png" class="logo2">
+    </header>
+
+    <!-- MENÚ -->
+    <nav>
+       <ul>
+                <li><a href="2pw_Dario.html">Inicio</a></li>
+
+                <li><a href="#">Grupos</a>
+                    <ul>
+                        <li class="limenu"><a href="saurisquios.html">Saurisquios</a></li>
+                        <li class="limenu"><a href="ornitisquios.html">Ornitisquios</a></li>
+                        <li class="limenu"><a href="voladores.html">Reptiles voladores</a></li>
+                        
+                    </ul>
+                </li>
+
+                <li><a href="perfiles.html">Perfiles repercutivos</a></li>
+                <li><a href="formulario.html">Registrate</a></li>
+            </ul>
+    </nav>
+
+    <!-- CONTENIDO -->
+    <main>
+        <h1>Galería Automática</h1>
+        <p>Las imágenes cambian solas cada segundo.</p>
+
+        <div class="contenedor-carrusel">
+            <img id="imagen-carrusel" src="imagenes/ptera1.jpg" alt="Dinosaurio">
+        </div>
+
+        <p id="contador-visitas" class="contador-visitas"></p>
+
+    </main>
+
+</div>
+
+<!-- JS externo -->
+<script src="JS/Java.js" defer></script>
+
+
+</body>
+</html>
+

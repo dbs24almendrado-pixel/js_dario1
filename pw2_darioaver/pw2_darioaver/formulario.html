@@ -1,0 +1,71 @@
+﻿<!DOCTYPE html>
+
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+	<link rel="stylesheet" href="CSS/hoja.css">
+</head>
+<body>
+	<div class="grid-container">
+
+		<!-- CABECERA -->
+		<header>
+			<h1 class="dino">DINOWIKI</h1>
+			<img src="imagenes/tituloa.png" alt="Logo" class="logo2">
+    </header>
+
+		<!-- MENÚ -->
+		
+		 <nav>
+            <ul>
+                <li><a href="2pw_Dario.html">Inicio</a></li>
+
+                <li><a href="#">Grupos</a>
+                    <ul>
+                        <li class="limenu"><a href="saurisquios.html">Saurisquios</a></li>
+                        <li class="limenu"><a href="ornitisquios.html">Ornitisquios</a></li>
+                        <li class="limenu"><a href="voladores.html">Reptiles voladores</a></li>
+                        
+                    </ul>
+                </li>
+
+                <li><a href="perfiles.html">Perfiles repercutivos</a></li>
+				<li><a href="formulario.html">Registrate</a></li>
+            </ul>
+        </nav>
+		<!-- CONTENIDO -->
+		<main>
+			<h1>Registro de Usuario</h1>
+			<p>Crea tu cuenta para acceder a contenido exclusivo de DINOWIKI</p>
+
+			<form class="form-registro" id="form-registro">
+				<div class="campo">
+					<label>Nombre completo</label>
+					<input type="text" id="nombre" placeholder="Introduce tu nombre" required>
+				</div>
+				<div class="campo">
+					<label>Correo electrónico</label>
+					<input type="email" id="email" placeholder="ejemplo@correo.com" required>
+				</div>
+				<div class="campo">
+					<label>Contraseña</label>
+					<input type="password" id="password" placeholder="Mínimo 6 caracteres" required>
+				</div>
+				<div class="campo">
+					<label>Confirmar contraseña</label>
+					<input type="password" id="password2" placeholder="Repite la contraseña" required>
+				</div>
+
+				<p id="error-msg" style="color: red; display: none;"></p>
+
+				<button type="submit" class="btn-registro">Registrarse</button>
+			</form>
+		</main>
+
+	</div>
+
+	<script src="JS/Java.js" defer></script>
+
+</body>
+</html>
